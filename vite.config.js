@@ -5,11 +5,12 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
-        main: resolve(__dirname, 'index.html'),
-        about: resolve(__dirname, 'about.html'),
-        contact: resolve(__dirname, 'contact.html'),
+        index: resolve(__dirname, 'index.html'),
+        currency: resolve(__dirname, 'currency.html'),
+        anime: resolve(__dirname, 'anime.html'),
+        waifu: resolve(__dirname, 'waifu.html')
       },
     },
   },
-  base: '/my-repo-name/', // ← ЗАМЕНИТЕ на имя вашего репозитория!
+  base: '/web-Api-app/',
 });
