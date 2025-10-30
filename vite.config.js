@@ -1,16 +1,23 @@
-import { defineConfig } from 'vite';
-import { resolve } from 'path';
+import { defineConfig } from 'vite'
+import { resolve } from 'path'
+
+const root = resolve(__dirname, './src')
+const outDir = resolve(__dirname, 'dist')
+
 
 export default defineConfig({
-  build: {
-    rollupOptions: {
-      input: {
-        index: resolve(__dirname, 'index.html'),
-        currency: resolve(__dirname, 'currency.html'),
-        anime: resolve(__dirname, 'anime.html'),
-        waifu: resolve(__dirname, 'waifu.html')
-      },
-    },
-  },
-  base: '/web-Api-app/',
-});
+     base: '/web-Api-app/',
+     root: root,
+     build: {
+            outDir: outDir,
+            rollupOptions: {
+                input: {
+                    main: resolve(root, 'index.html'),
+                    currency: resolve(root, 'currency.html'),
+                    waifu: resolve(root, 'waifu.html'),
+                    anime: resolve(root, 'anime.html'),
+                }
+            }
+        }
+    
+})
